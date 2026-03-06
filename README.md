@@ -3,7 +3,7 @@
 ## Making the project public
 I've shared the source code of this game for educational purposes. It's been (rougly) updated from Godot 3.x to version 4. While you can build and play it using Godot 4, be aware that it's not performance-optimized for this version, and there might be undiscovered bugs.
 
-This game holds a special place for me as it was my first complete software project. Keep in mind that I was learning the ropes in Godot, so the code reflects my learning curve. There are areas where I didn't adhere to best practices, to put it kindly. But hey, it's a finished project, right? :laughing: For security reasons, I've cleared the repo history due to some cloud resource names that were previously checked in.
+This game holds a special place for me as it was my first complete entirely solo software project. Keep in mind that I was learning the ropes in Godot, so the code reflects my learning curve. There are areas where I didn't adhere to best practices, to put it kindly. But hey, it's a finished project, right? :laughing: For security reasons, I've cleared the repo history due to some cloud resource names that were previously checked in.
 
 For those interested in the original and stable version built on Godot 3.x, it's available on Steam and itch.io.
 
@@ -50,3 +50,4 @@ Do you have what it takes to handle the struggle? Can you figure out a way to ma
 ![Grocery](https://img.itch.zone/aW1hZ2UvMTk1ODExNy8xMTUxNzM3Mi5wbmc=/original/N0GZtv.png)
 ![Robber](https://img.itch.zone/aW1hZ2UvMTk1ODExNy8xMTUxNDYyMC5wbmc=/original/NsTnQp.png)
 ![Unlockables](https://img.itch.zone/aW1hZ2UvMTk1ODExNy8xMTUxNzMzOS5wbmc=/original/8j3d71.png)
+
