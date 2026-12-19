@@ -146,6 +146,16 @@ func _on_Item3Image_mouse_entered():
 func _on_Item3Image_mouse_exited():
 	get_node("Window/BG/ClickArea/Item3").color = Color(0,0,0,0)
 
+func _on_Item3Image_gui_input(event):
+	if event is InputEventMouseButton:
+		if event.button_index == 1 and event.pressed:
+			var item = (Globals.inventory[3]).to_lower()
+			Globals.itemCursor = item
+			Input.set_custom_mouse_cursor(Globals.pointerDict[item])
+			get_node("Window").visible = false
+			Globals.inventoryOpen = false
+			Globals.closeZoomOnClick = false
+
 
 func _on_Item4Image_mouse_entered():
 	get_node("Window/BG/ClickArea/Item4").color = Color(1,1,1,1)
@@ -154,12 +164,32 @@ func _on_Item4Image_mouse_entered():
 func _on_Item4Image_mouse_exited():
 	get_node("Window/BG/ClickArea/Item4").color = Color(0,0,0,0)
 
+func _on_Item4Image_gui_input(event):
+	if event is InputEventMouseButton:
+		if event.button_index == 1 and event.pressed:
+			var item = (Globals.inventory[4]).to_lower()
+			Globals.itemCursor = item
+			Input.set_custom_mouse_cursor(Globals.pointerDict[item])
+			get_node("Window").visible = false
+			Globals.inventoryOpen = false
+			Globals.closeZoomOnClick = false
+
 func _on_Item5Image_mouse_entered():
 	get_node("Window/BG/ClickArea/Item5").color = Color(1,1,1,1)
 	Globals.closeZoomOnClick = false
 
 func _on_Item5Image_mouse_exited():
 	get_node("Window/BG/ClickArea/Item5").color = Color(0,0,0,0)
+
+func _on_Item5Image_gui_input(event):
+	if event is InputEventMouseButton:
+		if event.button_index == 1 and event.pressed:
+			var item = (Globals.inventory[5]).to_lower()
+			Globals.itemCursor = item
+			Input.set_custom_mouse_cursor(Globals.pointerDict[item])
+			get_node("Window").visible = false
+			Globals.inventoryOpen = false
+			Globals.closeZoomOnClick = false
 
 func _on_Settings_gui_input(event):
 	if event is InputEventMouseButton:

@@ -4,4 +4,4 @@
 
 [resource]
 shader = ExtResource( 1 )
-shader_param/desaturation_strength = 1.0
+shader_parameter/desaturation_strength = 1.0

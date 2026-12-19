@@ -8,11 +8,15 @@
 
 config_version=5
 
+[animation]
+
+compatibility/default_parent_skeleton_in_mesh_instance_3d=true
+
 [application]
 
 config/name="A Game You Can Afford In This Economy"
 run/main_scene="res://scenes/MainMenu.tscn"
-config/features=PackedStringArray("4.1")
+config/features=PackedStringArray("4.7")
 config/icon="res://art/newicon.png"
 config/windows_native_icon="res://art/newesticon.ico"
 
@@ -41,9 +45,9 @@ common/enable_pause_aware_picking=true
 
 [rendering]
 
-shading/overrides/force_vertex_shading.mobile=false
 shading/overrides/force_lambert_over_burley.mobile=false
 driver/depth_prepass/enable=false
+shading/overrides/force_vertex_shading.mobile=false
 quality/intended_usage/framebuffer_allocation=0
 quality/intended_usage/framebuffer_allocation.mobile=0
 quality/reflections/texture_array_reflections=false

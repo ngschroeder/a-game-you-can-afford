@@ -463,7 +463,7 @@ func getCurrentHeight():
 func resize_game(width: int, height: int, scale: float, newFullscreen):
 	var sceneNode = getSceneNode()
 
-	if newFullscreen == "true":
+	if str(newFullscreen) == "true":
 		get_window().mode = Window.MODE_EXCLUSIVE_FULLSCREEN
 		fullscreenEnabled = true
 		get_tree().root.content_scale_size = Vector2(1280,720)
@@ -1007,8 +1007,9 @@ func hungerTimer():
 	timer.start()
 
 func on_timeout():
-	var oldTimer = get_node("root/globals/HungerTimer")
+	var oldTimer = get_node_or_null("HungerTimer")
 	if oldTimer != null:
+		remove_child(oldTimer)
 		oldTimer.queue_free()
 	Globals.hungerMinutes += 1
 	print(Globals.hungerMinutes)
