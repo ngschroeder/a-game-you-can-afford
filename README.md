@@ -11,7 +11,7 @@ For those interested in the original and stable version built on Godot 3.x, it's
 [itch.io Page](https://arnick.itch.io/a-game-you-can-afford-in-this-economy "itch.io Page")
 
 ## Some more technical details
-UPDATE: I have (very roughly) ported the game from Godot 3 to 4. It runs. There are bugs, but mostly they just make things a little uglier. I had to strip out the various larger screen resolutions because they were broken horribly due to a lot of breaking changes related to display handling, and I don't feel like fixing them. I stripped out the telemetry stuff.
+UPDATE: I have (very roughly) ported the game from Godot 3 to 4.7. It runs. There are bugs, but mostly they just make things a little uglier. I had to strip out the various larger screen resolutions because they were broken horribly due to a lot of breaking changes related to display handling, and I don't feel like fixing them. The game used to have telemetry options but I stripped out the backend because I no longer maintain the backend storage, so whether telemetry is on or off in the options, it's not collected.
 
 <strike>The game is written in Godot 3.x. I am the sole collaborator. I implemented telemetry just to proof out the concept. Telemetry data consists of only a few things:
  - random player GUID created on first startup
